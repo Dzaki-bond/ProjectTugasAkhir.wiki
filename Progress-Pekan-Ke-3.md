@@ -1,1 +1,1 @@
-- pencodingan
+- Merancang ulang jika terdapat kesulitan di fitur & lanjut pengcodingan
