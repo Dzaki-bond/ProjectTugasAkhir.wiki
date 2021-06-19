@@ -1,1 +1,1 @@
-- Melanjutkan pencodean/coding
+- Full melanjutkan PengCodingan sekaligus perencanaan ulang jika menginginkan perubahan
