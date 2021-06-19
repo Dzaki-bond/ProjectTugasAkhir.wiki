@@ -1,0 +1,1 @@
+- Melanjutkan pencodean/coding
