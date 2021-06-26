@@ -1,1 +1,1 @@
--  mengganti firebase/data basenya, dll
+-  mengganti firebase/data basenya, dll tetapi di pekan ini saya masih ada kendala(error)
